@@ -1,0 +1,375 @@
+/* ---------- Cartões ---------- */
+.cd {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 1px 3px #0002;
+}
+
+/* ---------- Botões ---------- */
+button {
+  font: 600 16px Inter, system-ui, sans-serif;
+  border-radius: 12px;
+  padding: 13px;
+  border: 2px solid var(--bl);
+  background: var(--card);
+  color: var(--bl);
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+}
+
+button.p {
+  background: var(--bl);
+  color: #fff;
+}
+
+button.g {
+  background: var(--gr);
+  border-color: var(--gr);
+  color: #fff;
+}
+
+button:hover {
+  filter: brightness(.93);
+}
+
+button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.hd :focus-visible {
+  outline-color: #fff;
+}
+
+/* no cabeçalho azul o anel é branco */
+
+.ic {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+.hb {
+  width: 44px;
+  height: 44px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+  flex: none;
+}
+
+.lk {
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+  min-height: 44px;
+  color: var(--mu);
+  font-weight: 500;
+  padding: 8px;
+}
+
+/* Linha de botões (Anterior / Revisar / Próxima etc.) */
+.row {
+  display: flex;
+  gap: 6px;
+}
+
+.row button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 12px 6px;
+  gap: 4px;
+  font-size: 15px;
+}
+
+.row .ic {
+  width: 18px;
+  height: 18px;
+}
+
+button.fl.on {
+  background: var(--ye);
+  border-color: var(--ye);
+  color: var(--tx);
+}
+
+button.fl.on .ic {
+  fill: currentColor;
+}
+
+/* Barra de navegação fixa na parte de baixo da prova */
+.nav-fix {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin: 0 -16px -16px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: var(--bg);
+  border-top: 1px solid var(--ln);
+}
+
+/* ---------- Formulários ---------- */
+label {
+  font-weight: 600;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.hint {
+  font-size: 14px;
+  color: var(--mu);
+  margin-top: 3px;
+}
+
+.fld {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid var(--bd);
+  background: #fff;
+  border-radius: 12px;
+  padding: 0 4px 0 12px;
+  color: var(--bl);
+}
+
+.fld:focus-within {
+  border-color: var(--bl);
+}
+
+.fld:has(input:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.fld:has(input[aria-invalid="true"]) {
+  border-color: var(--rd);
+}
+
+.fld input {
+  border: 0;
+  outline: 0;
+  font: 400 16px Inter, system-ui, sans-serif;
+  padding: 13px 0;
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  color: var(--tx);
+}
+
+.eye {
+  width: 44px;
+  height: 44px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--bl);
+  flex: none;
+}
+
+.err {
+  color: var(--rd);
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 16px;
+}
+
+/* ---------- Etapas ---------- */
+.stp {
+  display: flex;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mu);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stp li {
+  flex: 1;
+  border-top: 4px solid var(--ln);
+  padding-top: 4px;
+}
+
+.stp .on {
+  border-color: var(--bl);
+  color: var(--bl);
+}
+
+/* Alternativas (radios nativos escondidos dentro de um label) */
+.opts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.op {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 13px;
+  background: var(--card);
+  color: var(--tx);
+  border: 2px solid var(--bd);
+  border-radius: 12px;
+  font: 400 16px Inter, system-ui, sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+.op:hover {
+  filter: brightness(.97);
+}
+
+.op.dis {
+  background: #EAEEF4;
+  border-style: dashed;
+  color: var(--mu);
+  cursor: not-allowed;
+}
+
+.op.dis:hover {
+  filter: none;
+}
+
+.op.dis .rad {
+  border-color: var(--bd);
+}
+
+/* Cartões de categoria (menu) */
+.cat {
+  align-items: flex-start;
+}
+
+.cat .rad {
+  margin-top: 2px;
+}
+
+.cat-t {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cat-h {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.cat-p {
+  font-size: 14px;
+  color: var(--mu);
+  line-height: 1.4;
+}
+
+.badge {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: var(--ln);
+  color: var(--tx);
+  font-size: 14px;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.op.s {
+  border-color: var(--bl);
+  background: var(--bl2);
+}
+
+.op b {
+  color: var(--bl);
+}
+
+.op input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+}
+
+.op:has(input:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.rad {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--bl);
+  border-radius: 50%;
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+
+.op.s .rad::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: var(--bl);
+  border-radius: 50%;
+}
+
+/* ---------- Ajuda ---------- */
+.help {
+  background: #FFF6D1;
+  border: 1px solid var(--ye);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  display: none;
+}
+
+.help.on {
+  display: block;
+}
+
+/* ---------- Janela de confirmação ---------- */
+.mo {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #1B2338b3;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.md {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 360px;
+}

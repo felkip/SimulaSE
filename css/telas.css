@@ -1,0 +1,207 @@
+/* ---------- Prova ---------- */
+.tm {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  background: #fff;
+  color: var(--bl);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tm .ic {
+  width: 16px;
+  height: 16px;
+}
+
+.tm.lw {
+  background: var(--rd);
+  color: #fff;
+}
+
+.bar {
+  height: 8px;
+  background: #E0E5EE;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--bl);
+}
+
+.bar i.x {
+  background: var(--rd);
+}
+
+.bar.pg {
+  height: 6px;
+}
+
+.enun {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+
+/* Placas desenhadas em SVG junto do enunciado */
+.placa {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 10px auto 2px;
+}
+
+/* Mapa de questões */
+.map {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 6), 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.map button {
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  margin: auto;
+  font: 700 14px 'JetBrains Mono', monospace;
+  background: #E0E5EE;
+  border-color: var(--bd);
+  color: var(--tx);
+  gap: 2px;
+}
+
+.map .ic {
+  width: 12px;
+  height: 12px;
+}
+
+.map .a {
+  background: var(--bl);
+  border-color: var(--bl);
+  color: #fff;
+}
+
+.map .r {
+  background: var(--ye);
+  border-color: var(--ye);
+  color: var(--tx);
+}
+
+/* Legenda do mapa */
+.lg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 14px;
+  color: var(--mu);
+  margin-top: 8px;
+}
+
+.lg span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sw {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  background: #E0E5EE;
+  border: 2px solid var(--bd);
+  color: var(--tx);
+}
+
+.sw.a {
+  background: var(--bl);
+  border-color: var(--bl);
+  color: #fff;
+}
+
+.sw.r {
+  background: var(--ye);
+  border-color: var(--ye);
+  color: var(--tx);
+}
+
+.sw .ic {
+  width: 12px;
+  height: 12px;
+  stroke-width: 3;
+}
+
+.map .c {
+  outline: 3px solid var(--tx);
+  outline-offset: 2px;
+}
+
+.map .c:focus-visible {
+  outline-color: var(--focus);
+  outline-offset: 4px;
+}
+
+/* ---------- Resultado ---------- */
+.tag {
+  background: var(--gr);
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  align-self: flex-start;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.tag.no {
+  background: var(--rd);
+}
+
+.mat {
+  margin-top: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.why {
+  background: var(--bl2);
+  border-left: 4px solid var(--bl);
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.okc {
+  color: var(--gr);
+}
+
+.errc {
+  color: var(--rd);
+}
+
+.okc .ic,
+.errc .ic {
+  width: 16px;
+  height: 16px;
+  vertical-align: -3px;
+  stroke-width: 3;
+}
+
+.qt {
+  font-weight: 400;
+  color: var(--mu);
+}
