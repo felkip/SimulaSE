@@ -20,3 +20,7 @@ As fontes vêm do Google Fonts. Sem internet, o protótipo funciona com as fonte
 - Confirmação antes de finalizar se houver questões em branco ou em revisão
 - Resultado com aprovação (70%), desempenho por matéria e gabarito comentado
 - Acessibilidade: navegação por teclado, foco gerenciado, avisos para leitores de tela e contraste mínimo de 3:1 nos controles
+
+## Link do site 
+
+https://felkip.github.io/SimulaSE/index.html
